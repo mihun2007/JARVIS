@@ -1,0 +1,8 @@
+openai>=2.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+reportlab>=4.0.0
+python-dotenv>=1.0.1
+pytest>=8.0.0
+sounddevice>=0.4.6
+soundfile>=0.12.1

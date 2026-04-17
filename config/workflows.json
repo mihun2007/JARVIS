@@ -1,0 +1,27 @@
+{
+  "work_mode": {
+    "description": "Open the core work apps.",
+    "steps": [
+      {"tool": "open_browser"},
+      {"tool": "open_app", "app_name": "Cursor"},
+      {"tool": "open_app", "app_name": "Telegram"}
+    ]
+  },
+  "coding_mode": {
+    "description": "Open the coding workspace.",
+    "steps": [
+      {"tool": "open_browser"},
+      {"tool": "open_app", "app_name": "Cursor"},
+      {"tool": "open_app", "app_name": "Telegram"},
+      {"tool": "open_url", "url": "https://github.com"}
+    ]
+  },
+  "editing_mode": {
+    "description": "Open the editing workspace.",
+    "steps": [
+      {"tool": "open_browser"},
+      {"tool": "open_app", "app_name": "Premiere Pro"},
+      {"tool": "open_app", "app_name": "Spotify"}
+    ]
+  }
+}

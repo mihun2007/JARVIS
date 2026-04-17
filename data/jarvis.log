@@ -1,0 +1,445 @@
+2026-04-14 08:35:40,424 INFO brain.router: command='cd /Users/mihunborinschi/Documents/MihunCode/jarvis-assistant' intent=unsupported category=unsupported handled=False result='I cannot route that locally yet.'
+2026-04-14 08:35:40,428 INFO brain.router: command='source .venv/bin/activate' intent=unsupported category=unsupported handled=False result='I cannot route that locally yet.'
+2026-04-14 08:35:40,428 INFO brain.router: command='python app/main.py' intent=unsupported category=unsupported handled=False result='I cannot route that locally yet.'
+2026-04-14 08:36:19,895 INFO brain.router: command='Jarvis, open browser' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 08:36:39,619 INFO brain.router: command='Jarvis, open chat' intent=open_app category=local_action handled=True result='Opened Telegram.'
+2026-04-14 08:36:51,060 INFO brain.router: command='Jarvis, open Spotify' intent=open_app category=local_action handled=False result='I could not open Spotify. Check that it is installed or update the app registry.'
+2026-04-14 08:37:04,783 INFO brain.router: command='Jarvis, open my work apps' intent=open_work_setup category=workflow_command handled=True result='Work setup opened.'
+2026-04-14 08:49:06,392 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:49:06,713 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 08:49:08,259 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:49:08,266 INFO brain.router: command='Jarvis, open browser' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 08:49:08,266 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 08:58:51,518 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:58:51,930 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 08:58:54,303 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:58:54,309 INFO brain.router: command='JARVIS, open Broswer' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 08:59:23,254 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 08:59:24,694 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:59:24,866 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 08:59:25,994 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 08:59:26,010 INFO brain.router: command='Джарвис, открой браузер.' intent=open_browser category=local_action handled=True result='Открыл браузер: Google Chrome.'
+2026-04-14 08:59:50,986 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 08:59:57,795 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 09:00:02,037 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 09:00:26,730 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 09:00:40,232 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 09:00:41,976 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 09:00:41,983 INFO brain.router: command='JARVIS, open chat.' intent=answer_general_question category=general_ai_question handled=True result='Which chat app do you want me to open?  \nFor example: ChatGPT, Messages, Slack, Discord, or your browser.'
+2026-04-14 09:00:57,747 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 09:01:01,448 INFO brain.router: command='' intent=unsupported category=unsupported handled=False result='I am listening. Give me a command when ready.'
+2026-04-14 09:05:20,954 INFO brain.router: command='Jarvis, open my editing apps' intent=open_app category=local_action handled=False result='I could not open my editing apps. Check that it is installed or update the app registry.'
+2026-04-14 09:05:31,808 INFO brain.router: command='Jarvis, open broswer' intent=open_app category=local_action handled=False result='I could not open broswer. Check that it is installed or update the app registry.'
+2026-04-14 09:05:46,468 INFO brain.router: command='Jarvis, open brower' intent=open_app category=local_action handled=False result='I could not open brower. Check that it is installed or update the app registry.'
+2026-04-14 09:05:59,295 INFO brain.router: command='Jarvis, open my works apps' intent=open_work_setup category=workflow_command handled=True result='Work Setup opened.'
+2026-04-14 09:06:33,773 INFO brain.router: command='remember my business setup opens browser, Telegram, Cursor' intent=unsupported category=local_action handled=True result='Workflow saved: business setup.'
+2026-04-14 09:07:45,959 INFO brain.router: command='remember my business setup opens browser, Telegram, Cursor, Visual Stuio Code' intent=unsupported category=local_action handled=True result='Workflow saved: business setup.'
+2026-04-14 09:07:52,477 INFO brain.router: command='business setup' intent=unsupported category=unsupported handled=False result='I cannot route that locally yet.'
+2026-04-14 09:08:00,036 INFO brain.router: command='Jarvis, open business setup' intent=open_work_setup category=workflow_command handled=False result='I started business setup, but some items need attention.'
+2026-04-14 12:07:20,377 INFO brain.router: command='remember my film setup opens https://kinovibe.vip/680-pobeg-iz-tyurmy-prison-break-3-sezon-2007.html' intent=unsupported category=local_action handled=True result='Workflow saved: film setup.'
+2026-04-14 12:07:33,692 INFO brain.router: command='Jarvis, open film setup' intent=open_work_setup category=workflow_command handled=False result='I started film setup, but some items need attention.'
+2026-04-14 12:11:37,742 INFO brain.router: command='help' intent=unsupported category=unsupported handled=True result='Ready.\nTry:\n- Jarvis, open browser\n- Jarvis, open https://example.com\n- Jarvis, open Spotify\n- Jarvis, open my work apps\n- remember my editing apps opens Cursor, Spotify\n- Jarvis, open my editing apps\n- remember preference tone = concise\n- remember app alias notes = Obsidian\n- Jarvis, what is a vector database?\n- status\n- quit'
+2026-04-14 12:15:11,722 INFO brain.router: command='Jarvis, open my work apps' intent=open_work_setup category=workflow_command handled=False result="I do not know the workflow 'work setup'."
+2026-04-14 12:15:26,748 INFO brain.router: command='Jarvis, open work setup' intent=open_work_setup category=workflow_command handled=False result="I do not know the workflow 'work setup'."
+2026-04-14 12:16:44,393 INFO brain.router: command='Jarvis, open browser' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 12:17:04,232 INFO tools.workflow_engine: workflow=coding_mode starting steps=4
+2026-04-14 12:17:04,427 INFO tools.workflow_engine: workflow=coding_mode step=browser success=True result='Opened Google Chrome.'
+2026-04-14 12:17:04,512 INFO tools.workflow_engine: workflow=coding_mode step=Cursor success=True result='Opened Cursor.'
+2026-04-14 12:17:04,562 INFO tools.workflow_engine: workflow=coding_mode step=Telegram success=True result='Opened Telegram.'
+2026-04-14 12:17:05,072 INFO tools.workflow_engine: workflow=coding_mode step=https://github.com success=True result='Opened https://github.com.'
+2026-04-14 12:17:05,072 INFO brain.router: command='Jarvis, start coding mode' intent=open_work_setup category=workflow_command handled=True result='Coding Mode is ready.'
+2026-04-14 14:08:54,604 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:08:57,000 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:08:57,306 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 14:08:59,285 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:08:59,291 INFO brain.router: command='JAR is open browser.' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 14:13:08,586 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:13:10,137 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:13:10,142 INFO tools.workflow_engine: workflow=work_mode starting steps=3
+2026-04-14 14:13:10,411 INFO tools.workflow_engine: workflow=work_mode step=browser success=True result='Opened Google Chrome.'
+2026-04-14 14:13:10,499 INFO tools.workflow_engine: workflow=work_mode step=Cursor success=True result='Opened Cursor.'
+2026-04-14 14:13:10,545 INFO tools.workflow_engine: workflow=work_mode step=Telegram success=True result='Opened Telegram.'
+2026-04-14 14:13:10,546 INFO brain.orchestrator: tool=open_work_setup success=True result='Work Mode is ready.'
+2026-04-14 14:13:11,826 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:13:11,845 INFO brain.router: command='Джарвис, open my work setup.' intent=open_work_setup category=workflow_command handled=True result='Готово: Work Mode запущен — открыты browser, Cursor и Telegram.'
+2026-04-14 14:13:33,373 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:13:35,743 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:13:35,752 INFO brain.router: command='Джарвис, опен фильм сетап.' intent=answer_general_question category=general_ai_question handled=True result='Что именно открыть?\n\nЕсли вы про локальное приложение или workflow, уточните название:\n- приложение: например, `VLC`, `QuickTime Player`\n- workflow: например, `editing_mode`, `work_mode`\n\nЕсли хотите, могу:\n- открыть браузер\n- открыть конкретный сайт\n- запустить локальный workflow\n\nНапишите точное название, и я сделаю это.'
+2026-04-14 14:13:52,138 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:13:53,219 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:13:53,221 INFO brain.orchestrator: tool=open_url success=False result='Please confirm before I run open_url for https://www.youtube.com.'
+2026-04-14 14:13:54,621 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:13:54,625 INFO brain.router: command='Jaris. Open YouTube.' intent=open_url category=local_action handled=True result='Please confirm: open YouTube in your browser?'
+2026-04-14 14:14:05,136 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:14:08,817 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:14:09,012 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 14:14:10,283 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:14:10,290 INFO brain.router: command='Джарвис, Open browser.' intent=open_browser category=local_action handled=True result='Готово — открыл Google Chrome.'
+2026-04-14 14:20:46,564 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:20:49,758 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:20:49,965 INFO brain.orchestrator: tool=open_browser success=True result='Opened Google Chrome.'
+2026-04-14 14:20:51,183 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:20:51,192 INFO brain.router: command='Open браузер.' intent=open_browser category=local_action handled=True result='Opened Google Chrome.'
+2026-04-14 14:21:10,160 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-14 14:21:12,311 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-14 14:21:12,319 INFO brain.router: command='Ты робишь, кіде курсор.' intent=answer_general_question category=general_ai_question handled=True result='Похоже, вы имеете в виду: «Ты видишь, где курсор?»\n\nНет — я не вижу ваш экран и положение курсора сам по себе.  \nНо я могу помочь, если вы:\n\n- опишете, что на экране,\n- пришлёте скриншот,\n- или скажете, что именно нужно сделать с курсором/окном.'
+2026-04-15 12:13:40,045 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 12:18:33,031 INFO brain.router: command='open Word app' intent=open_app category=local_action handled=False result='I could not open Word app. Check that it is installed or update the app registry.'
+2026-04-15 12:18:42,538 INFO brain.router: command='Jarvis, open Word' intent=open_url category=local_action handled=False result='Please confirm before I run open_url for word.'
+2026-04-15 12:19:06,396 INFO brain.router: command='Jarvis, open YouTube' intent=open_url category=local_action handled=True result='Opened https://www.youtube.com.'
+2026-04-15 14:48:19,738 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 14:48:23,531 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-15 14:48:23,608 INFO brain.router: command='Če je izpust?' intent=answer_general_question category=general_ai_question handled=True result='Da — **če** je slovenska beseda za „if”.\n\nČe si mislil **izpust**:\n- **izpust** = „omiterea”, „elipsa”, „evacuare/emisie”, în funcție de context\n- exemple:\n  - **izpust besede** = omiterea unui cuvânt\n  - **industrijski izpusti** = emisii industriale\n\nDacă vrei, pot să-ți traduc expresia completă în română.'
+2026-04-15 15:20:26,135 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:20:26,225 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-15 15:20:30,278 INFO voice.wake_word: wake detector heard first clap peak=0.152
+2026-04-15 15:20:30,661 INFO voice.wake_word: wake detector heard clap 2 peak=0.256 gap_ms=382
+2026-04-15 15:20:30,661 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:20:45,837 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:20:45,852 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:20:45,852 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:20:49,743 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-15 15:20:51,280 INFO voice.wake_word: wake detector heard first clap peak=0.161
+2026-04-15 15:20:52,102 INFO voice.wake_word: wake detector heard clap 2 peak=0.139 gap_ms=822
+2026-04-15 15:20:52,102 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:21:05,676 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:21:05,679 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:21:05,679 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:21:11,142 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-15 15:21:11,296 INFO voice.wake_word: wake detector heard clap 2 peak=0.124 gap_ms=154
+2026-04-15 15:21:11,296 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:21:24,770 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:21:24,772 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:21:24,773 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:21:26,686 INFO voice.wake_word: wake detector heard first clap peak=0.130
+2026-04-15 15:21:27,178 INFO voice.wake_word: wake detector heard clap 2 peak=0.121 gap_ms=491
+2026-04-15 15:21:27,178 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:25:41,559 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:25:43,161 INFO voice.wake_word: wake detector heard first clap peak=0.648
+2026-04-15 15:25:43,490 INFO voice.wake_word: wake detector heard clap 2 peak=0.203 gap_ms=329
+2026-04-15 15:25:43,490 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:25:44,985 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:26:01,097 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:26:01,115 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:26:01,115 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:26:12,627 INFO voice.wake_word: wake detector heard first clap peak=0.126
+2026-04-15 15:26:13,097 INFO voice.wake_word: wake detector heard clap 2 peak=0.159 gap_ms=470
+2026-04-15 15:26:13,097 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:26:14,235 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:26:28,873 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:26:28,875 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:26:28,875 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:26:33,636 INFO voice.wake_word: wake detector heard first clap peak=0.120
+2026-04-15 15:27:00,015 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-15 15:27:02,488 INFO voice.wake_word: wake detector heard first clap peak=0.126
+2026-04-15 15:27:05,829 INFO voice.wake_word: wake detector heard first clap peak=0.124
+2026-04-15 15:27:06,871 INFO voice.wake_word: wake detector heard clap 2 peak=0.123 gap_ms=1042
+2026-04-15 15:27:06,871 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:27:08,138 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:27:22,840 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:27:25,336 INFO httpx: HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 200 OK"
+2026-04-15 15:27:25,409 INFO brain.router: command="Hi there, I'm Onyx, deep and steady like..." intent=answer_general_question category=general_ai_question handled=True result='Salut, Onyx. Sună puternic și calm. Cu ce te ajut?'
+2026-04-15 15:27:26,519 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:27:32,981 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:27:33,610 INFO voice.wake_word: wake detector heard first clap peak=0.123
+2026-04-15 15:27:34,684 INFO voice.wake_word: wake detector heard clap 2 peak=0.129 gap_ms=1073
+2026-04-15 15:27:34,684 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:27:35,755 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:27:50,107 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:27:50,108 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:27:50,108 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:27:55,627 INFO voice.wake_word: wake detector heard first clap peak=0.120
+2026-04-15 15:27:58,557 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-15 15:28:08,034 INFO voice.wake_word: wake detector heard first clap peak=0.206
+2026-04-15 15:28:15,018 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-15 15:28:16,607 INFO voice.wake_word: wake detector heard first clap peak=0.120
+2026-04-15 15:28:16,757 INFO voice.wake_word: wake detector heard clap 2 peak=0.121 gap_ms=150
+2026-04-15 15:28:16,757 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:28:18,574 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:28:33,738 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:28:33,742 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:28:33,742 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:28:34,242 INFO voice.wake_word: wake detector heard first clap peak=0.143
+2026-04-15 15:28:39,617 INFO voice.wake_word: wake detector heard first clap peak=0.294
+2026-04-15 15:28:44,032 INFO voice.wake_word: wake detector heard first clap peak=0.170
+2026-04-15 15:28:51,133 INFO voice.wake_word: wake detector heard first clap peak=0.140
+2026-04-15 15:28:51,285 INFO voice.wake_word: wake detector heard clap 2 peak=0.154 gap_ms=152
+2026-04-15 15:28:51,285 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:28:52,352 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:29:06,696 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:29:06,702 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:29:06,703 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:29:06,996 INFO voice.wake_word: wake detector heard first clap peak=0.123
+2026-04-15 15:29:07,350 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=353
+2026-04-15 15:29:07,350 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:29:08,649 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:29:23,085 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:29:23,086 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:29:23,087 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:29:24,771 INFO voice.wake_word: wake detector heard first clap peak=0.137
+2026-04-15 15:29:25,159 INFO voice.wake_word: wake detector heard clap 2 peak=0.150 gap_ms=388
+2026-04-15 15:29:25,159 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:29:26,412 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:29:38,317 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:29:38,319 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:29:38,319 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:29:38,893 INFO voice.wake_word: wake detector heard first clap peak=0.129
+2026-04-15 15:29:40,499 INFO voice.wake_word: wake detector heard first clap peak=0.192
+2026-04-15 15:29:40,886 INFO voice.wake_word: wake detector heard clap 2 peak=0.144 gap_ms=386
+2026-04-15 15:29:40,886 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:29:42,208 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:31:42,442 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:31:44,751 INFO voice.wake_word: wake detector heard first clap peak=0.125
+2026-04-15 15:31:45,952 INFO voice.wake_word: wake detector heard clap 2 peak=2.408 gap_ms=1200
+2026-04-15 15:31:45,952 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:31:47,183 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:31:58,725 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:31:58,733 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:31:58,733 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:32:00,290 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-15 15:32:01,504 INFO voice.wake_word: wake detector heard clap 2 peak=0.139 gap_ms=1213
+2026-04-15 15:32:01,504 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:32:02,440 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:32:13,343 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:32:13,351 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:32:13,351 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:32:46,799 INFO voice.wake_word: wake detector heard first clap peak=0.120
+2026-04-15 15:32:47,740 INFO voice.wake_word: wake detector heard clap 2 peak=0.124 gap_ms=940
+2026-04-15 15:32:47,740 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:32:49,288 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:32:59,421 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:32:59,423 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:32:59,423 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:32:59,949 INFO voice.wake_word: wake detector heard first clap peak=0.135
+2026-04-15 15:33:00,561 INFO voice.wake_word: wake detector heard clap 2 peak=0.120 gap_ms=612
+2026-04-15 15:33:00,562 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:33:01,895 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:33:11,827 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:33:11,829 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:33:11,829 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:33:13,796 INFO voice.wake_word: wake detector heard first clap peak=0.166
+2026-04-15 15:33:14,160 INFO voice.wake_word: wake detector heard clap 2 peak=0.127 gap_ms=364
+2026-04-15 15:33:14,161 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:33:15,116 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:33:26,111 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:33:26,113 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:33:26,114 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:33:30,111 INFO voice.wake_word: wake detector heard first clap peak=0.184
+2026-04-15 15:33:30,831 INFO voice.wake_word: wake detector heard clap 2 peak=0.124 gap_ms=720
+2026-04-15 15:33:30,833 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:33:32,488 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:33:43,312 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-04-15 15:33:43,316 WARNING voice.background_wake: wake voice turn failed: I could not hear a command in that recording.
+2026-04-15 15:33:43,316 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:33:44,965 INFO voice.wake_word: wake detector heard first clap peak=0.133
+2026-04-15 15:33:48,827 INFO voice.wake_word: wake detector heard first clap peak=0.135
+2026-04-15 15:33:49,179 INFO voice.wake_word: wake detector heard clap 2 peak=0.147 gap_ms=351
+2026-04-15 15:33:49,179 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:33:50,736 INFO httpx: HTTP Request: POST https://api.openai.com/v1/audio/speech "HTTP/1.1 200 OK"
+2026-04-15 15:37:33,057 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:37:35,059 INFO voice.wake_word: wake detector heard first clap peak=0.300
+2026-04-15 15:37:35,296 INFO voice.wake_word: wake detector heard clap 2 peak=0.128 gap_ms=237
+2026-04-15 15:37:35,296 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:37:35,411 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:37:35,457 INFO voice.wake_word: wake detector heard first clap peak=1.571
+2026-04-15 15:37:53,620 INFO voice.wake_word: wake detector heard first clap peak=0.133
+2026-04-15 15:37:53,857 INFO voice.wake_word: wake detector heard clap 2 peak=0.257 gap_ms=236
+2026-04-15 15:37:53,857 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:37:53,986 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:37:54,035 INFO voice.wake_word: wake detector heard first clap peak=0.258
+2026-04-15 15:38:00,930 INFO voice.wake_word: wake detector heard first clap peak=0.179
+2026-04-15 15:38:01,205 INFO voice.wake_word: wake detector heard clap 2 peak=0.293 gap_ms=275
+2026-04-15 15:38:01,205 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:38:01,319 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:38:01,381 INFO voice.wake_word: wake detector heard first clap peak=0.131
+2026-04-15 15:38:06,555 INFO voice.wake_word: wake detector heard first clap peak=0.140
+2026-04-15 15:38:06,823 INFO voice.wake_word: wake detector heard clap 2 peak=0.443 gap_ms=268
+2026-04-15 15:38:06,823 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 15:38:06,938 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 15:38:07,009 INFO voice.wake_word: wake detector heard first clap peak=0.460
+2026-04-15 15:38:08,911 INFO voice.wake_word: wake detector heard first clap peak=0.135
+2026-04-15 15:38:11,708 INFO voice.wake_word: wake detector heard first clap peak=0.127
+2026-04-15 15:38:22,478 INFO voice.wake_word: wake detector heard first clap peak=0.146
+2026-04-15 15:38:22,628 INFO voice.wake_word: wake detector heard clap 2 peak=0.186 gap_ms=150
+2026-04-15 15:38:22,628 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:33,988 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:34,132 INFO voice.wake_word: wake detector heard first clap peak=0.172
+2026-04-15 21:39:35,391 INFO voice.wake_word: wake detector heard clap 2 peak=0.279 gap_ms=1259
+2026-04-15 21:39:35,391 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:35,515 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:35,560 INFO voice.wake_word: wake detector heard first clap peak=0.140
+2026-04-15 21:39:44,533 INFO voice.wake_word: wake detector heard first clap peak=0.165
+2026-04-15 21:39:44,683 INFO voice.wake_word: wake detector heard clap 2 peak=0.189 gap_ms=150
+2026-04-15 21:39:44,683 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:44,843 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:44,893 INFO voice.wake_word: wake detector heard first clap peak=0.172
+2026-04-15 21:39:46,984 INFO voice.wake_word: wake detector heard first clap peak=0.184
+2026-04-15 21:39:47,135 INFO voice.wake_word: wake detector heard clap 2 peak=0.248 gap_ms=150
+2026-04-15 21:39:47,135 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:47,255 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:47,300 INFO voice.wake_word: wake detector heard first clap peak=0.164
+2026-04-15 21:39:47,751 INFO voice.wake_word: wake detector heard clap 2 peak=0.157 gap_ms=450
+2026-04-15 21:39:47,751 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:47,886 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:47,943 INFO voice.wake_word: wake detector heard first clap peak=0.130
+2026-04-15 21:39:48,717 INFO voice.wake_word: wake detector heard clap 2 peak=0.128 gap_ms=774
+2026-04-15 21:39:48,718 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:48,837 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:48,877 INFO voice.wake_word: wake detector heard first clap peak=0.152
+2026-04-15 21:39:49,096 INFO voice.wake_word: wake detector heard clap 2 peak=0.134 gap_ms=218
+2026-04-15 21:39:49,096 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:49,245 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:53,049 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-15 21:39:53,200 INFO voice.wake_word: wake detector heard clap 2 peak=0.196 gap_ms=150
+2026-04-15 21:39:53,200 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:53,352 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:53,404 INFO voice.wake_word: wake detector heard first clap peak=0.273
+2026-04-15 21:39:53,556 INFO voice.wake_word: wake detector heard clap 2 peak=0.214 gap_ms=151
+2026-04-15 21:39:53,556 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:53,663 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:53,707 INFO voice.wake_word: wake detector heard first clap peak=0.200
+2026-04-15 21:39:53,859 INFO voice.wake_word: wake detector heard clap 2 peak=0.180 gap_ms=151
+2026-04-15 21:39:53,859 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:53,973 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:54,038 INFO voice.wake_word: wake detector heard first clap peak=0.238
+2026-04-15 21:39:55,362 INFO voice.wake_word: wake detector heard first clap peak=0.190
+2026-04-15 21:39:55,590 INFO voice.wake_word: wake detector heard clap 2 peak=0.152 gap_ms=227
+2026-04-15 21:39:55,590 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:55,705 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:55,758 INFO voice.wake_word: wake detector heard first clap peak=0.141
+2026-04-15 21:39:56,524 INFO voice.wake_word: wake detector heard clap 2 peak=0.121 gap_ms=765
+2026-04-15 21:39:56,524 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:56,679 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:56,975 INFO voice.wake_word: wake detector heard first clap peak=0.139
+2026-04-15 21:39:57,139 INFO voice.wake_word: wake detector heard clap 2 peak=0.139 gap_ms=164
+2026-04-15 21:39:57,139 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:57,286 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:57,428 INFO voice.wake_word: wake detector heard first clap peak=0.123
+2026-04-15 21:39:57,579 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=150
+2026-04-15 21:39:57,579 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:57,706 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:57,755 INFO voice.wake_word: wake detector heard first clap peak=0.205
+2026-04-15 21:39:57,914 INFO voice.wake_word: wake detector heard clap 2 peak=0.125 gap_ms=159
+2026-04-15 21:39:57,914 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:58,064 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:58,144 INFO voice.wake_word: wake detector heard first clap peak=0.147
+2026-04-15 21:39:58,671 INFO voice.wake_word: wake detector heard clap 2 peak=0.130 gap_ms=526
+2026-04-15 21:39:58,671 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:58,795 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:58,842 INFO voice.wake_word: wake detector heard first clap peak=0.285
+2026-04-15 21:39:59,104 INFO voice.wake_word: wake detector heard clap 2 peak=0.143 gap_ms=261
+2026-04-15 21:39:59,104 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:59,221 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:59,277 INFO voice.wake_word: wake detector heard first clap peak=0.138
+2026-04-15 21:39:59,431 INFO voice.wake_word: wake detector heard clap 2 peak=0.125 gap_ms=154
+2026-04-15 21:39:59,431 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:59,545 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:39:59,594 INFO voice.wake_word: wake detector heard first clap peak=0.138
+2026-04-15 21:39:59,837 INFO voice.wake_word: wake detector heard clap 2 peak=0.127 gap_ms=242
+2026-04-15 21:39:59,837 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:39:59,972 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:40:00,020 INFO voice.wake_word: wake detector heard first clap peak=0.177
+2026-04-15 21:40:01,267 INFO tools.workflow_engine: workflow=work_mode starting steps=3
+2026-04-15 21:40:01,469 INFO tools.workflow_engine: workflow=work_mode step=browser success=True result='Opened Google Chrome.'
+2026-04-15 21:40:01,666 INFO tools.workflow_engine: workflow=work_mode step=Cursor success=True result='Opened Cursor.'
+2026-04-15 21:40:01,953 INFO tools.workflow_engine: workflow=work_mode step=Telegram success=True result='Opened Telegram.'
+2026-04-15 21:40:04,001 INFO voice.wake_word: wake detector heard first clap peak=0.123
+2026-04-15 21:40:05,244 INFO voice.wake_word: wake detector heard clap 2 peak=0.127 gap_ms=1242
+2026-04-15 21:40:05,245 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:40:05,381 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:40:06,465 INFO voice.wake_word: wake detector heard first clap peak=0.123
+2026-04-15 21:40:06,674 INFO voice.wake_word: wake detector heard clap 2 peak=0.133 gap_ms=208
+2026-04-15 21:40:06,674 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:40:06,831 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:40:06,926 INFO voice.wake_word: wake detector heard first clap peak=0.125
+2026-04-15 21:40:07,296 INFO voice.wake_word: wake detector heard clap 2 peak=0.144 gap_ms=369
+2026-04-15 21:40:07,296 INFO voice.wake_word: wake detector double clap detected
+2026-04-15 21:40:07,401 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-15 21:40:07,645 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-15 21:40:09,391 INFO voice.wake_word: wake detector heard first clap peak=0.146
+2026-04-15 21:40:10,794 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-15 21:40:10,945 INFO voice.wake_word: wake detector heard clap 2 peak=0.137 gap_ms=150
+2026-04-15 21:40:10,945 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 14:25:34,111 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 14:34:46,109 INFO voice.wake_word: wake detector heard first clap peak=0.129
+2026-04-16 14:37:16,776 INFO voice.wake_word: wake detector heard first clap peak=0.143
+2026-04-16 14:37:16,937 INFO voice.wake_word: wake detector heard clap 2 peak=0.137 gap_ms=161
+2026-04-16 14:37:16,937 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:17:13,357 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:17:13,541 INFO voice.wake_word: wake detector heard first clap peak=0.128
+2026-04-16 22:18:30,839 INFO voice.wake_word: wake detector heard first clap peak=0.129
+2026-04-16 22:18:34,110 INFO voice.wake_word: wake detector heard first clap peak=0.154
+2026-04-16 22:18:34,262 INFO voice.wake_word: wake detector heard clap 2 peak=0.138 gap_ms=151
+2026-04-16 22:18:34,262 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:18:34,426 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:18:34,518 INFO voice.wake_word: wake detector heard first clap peak=0.125
+2026-04-16 22:18:39,084 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-16 22:18:40,246 INFO voice.wake_word: wake detector heard clap 2 peak=0.122 gap_ms=1162
+2026-04-16 22:18:40,246 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:18:40,367 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:18:40,705 INFO voice.wake_word: wake detector heard first clap peak=0.125
+2026-04-16 22:18:41,867 INFO voice.wake_word: wake detector heard clap 2 peak=0.122 gap_ms=1162
+2026-04-16 22:18:41,867 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:18:42,013 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:18:42,097 INFO voice.wake_word: wake detector heard first clap peak=0.121
+2026-04-16 22:18:45,590 INFO voice.wake_word: wake detector heard first clap peak=0.120
+2026-04-16 22:18:47,242 INFO voice.wake_word: wake detector heard first clap peak=0.130
+2026-04-16 22:18:49,585 INFO voice.wake_word: wake detector heard first clap peak=0.134
+2026-04-16 22:18:50,698 INFO voice.wake_word: wake detector heard clap 2 peak=0.122 gap_ms=1112
+2026-04-16 22:18:50,698 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:18:50,850 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:10,219 INFO voice.wake_word: wake detector heard first clap peak=0.131
+2026-04-16 22:19:10,456 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=236
+2026-04-16 22:19:10,456 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:10,585 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:11,680 INFO voice.wake_word: wake detector heard first clap peak=0.135
+2026-04-16 22:19:11,830 INFO voice.wake_word: wake detector heard clap 2 peak=0.137 gap_ms=150
+2026-04-16 22:19:11,830 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:11,944 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:12,034 INFO voice.wake_word: wake detector heard first clap peak=0.162
+2026-04-16 22:19:12,495 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=460
+2026-04-16 22:19:12,495 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:12,615 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:12,922 INFO voice.wake_word: wake detector heard first clap peak=0.122
+2026-04-16 22:19:13,460 INFO voice.wake_word: wake detector heard clap 2 peak=0.152 gap_ms=537
+2026-04-16 22:19:13,460 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:13,599 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:13,688 INFO voice.wake_word: wake detector heard first clap peak=0.147
+2026-04-16 22:19:14,266 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=578
+2026-04-16 22:19:14,266 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:14,389 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:14,480 INFO voice.wake_word: wake detector heard first clap peak=0.180
+2026-04-16 22:19:14,674 INFO voice.wake_word: wake detector heard clap 2 peak=0.145 gap_ms=194
+2026-04-16 22:19:14,674 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:14,785 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:35,398 INFO voice.wake_word: wake detector heard first clap peak=0.142
+2026-04-16 22:19:35,715 INFO voice.wake_word: wake detector heard clap 2 peak=0.139 gap_ms=317
+2026-04-16 22:19:35,715 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:35,848 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:35,941 INFO voice.wake_word: wake detector heard first clap peak=0.134
+2026-04-16 22:19:44,514 INFO voice.wake_word: wake detector heard first clap peak=0.135
+2026-04-16 22:19:45,189 INFO voice.wake_word: wake detector heard clap 2 peak=0.160 gap_ms=674
+2026-04-16 22:19:45,189 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:45,341 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:45,428 INFO voice.wake_word: wake detector heard first clap peak=0.142
+2026-04-16 22:19:45,789 INFO voice.wake_word: wake detector heard clap 2 peak=0.121 gap_ms=360
+2026-04-16 22:19:45,789 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:19:45,920 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:19:46,016 INFO voice.wake_word: wake detector heard first clap peak=0.140
+2026-04-16 22:20:26,684 INFO voice.wake_word: wake detector heard first clap peak=0.138
+2026-04-16 22:20:26,834 INFO voice.wake_word: wake detector heard clap 2 peak=0.208 gap_ms=150
+2026-04-16 22:20:26,834 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:20:26,973 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:20:27,056 INFO voice.wake_word: wake detector heard first clap peak=0.155
+2026-04-16 22:20:27,252 INFO voice.wake_word: wake detector heard clap 2 peak=0.135 gap_ms=195
+2026-04-16 22:20:27,252 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:20:27,368 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:20:27,491 INFO voice.wake_word: wake detector heard first clap peak=0.130
+2026-04-16 22:20:27,718 INFO voice.wake_word: wake detector heard clap 2 peak=0.144 gap_ms=226
+2026-04-16 22:20:27,718 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:20:27,939 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:20:28,399 INFO voice.wake_word: wake detector heard first clap peak=0.139
+2026-04-16 22:20:28,651 INFO voice.wake_word: wake detector heard clap 2 peak=0.126 gap_ms=252
+2026-04-16 22:20:28,651 INFO voice.wake_word: wake detector double clap detected
+2026-04-16 22:20:28,762 INFO voice.wake_word: wake detector listening threshold=0.12 min_gap_ms=150 max_gap_ms=1300
+2026-04-16 22:20:29,090 INFO voice.wake_word: wake detector heard first clap peak=0.127
